@@ -1,0 +1,101 @@
+body{
+    background-color: #fffdf6;
+    color: #588157;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    margin: 10;
+    padding: 20;}
+
+header{background-color: #f2ecdd;}
+
+
+h1, h2, h3{font-family: 'Bebas Neue', sans-serif;
+    text-align: center;
+    letter-spacing: 1px;}
+
+h1{font-size: 4rem;}
+
+h2{font-size: 2.5rem;}
+
+h3{font-size: 1.7rem;}
+
+/* NAVBAR */
+
+.navbar{padding: 1rem;}
+
+.navbar-brand{font-size: 1.8rem;}
+
+/* HERO */
+
+header{
+    background-color: white;
+    padding: 5rem 2rem;
+    text-align: center;}
+
+header p{
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 1.5rem;}
+
+
+.btn{
+    border-radius: 50px;
+    padding: 10px 25px;}
+
+
+section{
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+
+.modal-content{
+    border-radius: 15px;
+    background-color: #b0cfaf;
+    color: #fffdf6;
+}
+
+
+.carousel img{
+    width: 100%;
+    height: auto;
+}
+
+.card{
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    color: #588157;
+}
+
+.card-img-top{
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+
+h1, h2, h3{
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+}
+
+p, a, button{
+    font-family: 'Poppins', sans-serif;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+    }
+
+}
+
+header{
+    animation: fadeIn 2s ease-in-out;
+}

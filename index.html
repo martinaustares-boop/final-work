@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportClub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">
+            Elite Sports Club
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                   <a class="nav-link" href="https://www.fifa.com">Football</a>
+                </li>
+
+                <li class="nav-item">
+                     <a class="nav-link" href="https://www.atptour.com">Tennis</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="https://www.worldaquatics.com">Swimming</a>
+                </li>
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- Hero Section -->
+
+<header class="text-center p-5 bg-light">
+
+    <h1>Elite Sports Club</h1>
+
+    <h2>Train, Compete and Grow</h2>
+
+    <p>
+        Join our community and enjoy professional sports facilities.
+    </p>
+
+    <a href="#sports"
+       class="btn btn-success">
+       Join Now
+    </a>
+</header>
+<!-- About Section -->
+
+<section class="container my-5">
+
+    <h2>About Our Club</h2>
+
+    <p>
+        Elite Sports Club offers professional facilities for athletes of all levels.
+        Members can participate in football, tennis and swimming programs while
+        enjoying a friendly and competitive environment.
+    </p>
+
+</section>
+
+<!-- Carousel -->
+
+<div id="sportsCarousel" class="carousel slide container mb-5">
+
+    <div class="carousel-indicators">
+
+        <button type="button"
+                data-bs-target="#sportsCarousel"
+                data-bs-slide-to="0"
+                class="active">
+        </button>
+
+        <button type="button"
+                data-bs-target="#sportsCarousel"
+                data-bs-slide-to="1">
+        </button>
+
+        <button type="button"
+                data-bs-target="#sportsCarousel"
+                data-bs-slide-to="2">
+        </button>
+
+    </div>
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="images/football.jpg"
+                 class="d-block w-100"
+                 alt="Football">
+        </div>
+
+        <div class="carousel-item">
+            <img src="images/swimming.jpg"
+                 class="d-block w-100"
+                 alt="Swimming">
+        </div>
+
+        <div class="carousel-item">
+            <img src="images/tenis.jpg"
+                 class="d-block w-100"
+                 alt="Tennis">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev"
+            type="button"
+            data-bs-target="#sportsCarousel"
+            data-bs-slide="prev">
+
+        <span class="carousel-control-prev-icon"></span>
+
+    </button>
+
+    <button class="carousel-control-next"
+            type="button"
+            data-bs-target="#sportsCarousel"
+            data-bs-slide="next">
+
+        <span class="carousel-control-next-icon"></span>
+
+    </button>
+</div>
+<!-- Sports Section -->
+
+<section id="sports" class="container my-5">
+
+    <h2 class="text-center mb-4">
+        Our Sports Programs
+    </h2>
+
+    <div class="row">
+
+        <div class="col-md-4 mb-4">
+
+            <div class="card h-100">
+
+                <img src="images/messi card.jpg"
+                     class="card-img-top"
+                     alt="Football">
+
+                <div class="card-body">
+
+                    <h3>Football</h3>
+
+                    <p>
+                        Join our football academy and train with experienced coaches.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4 mb-4">
+
+            <div class="card h-100">
+
+                <img src="images/serena_williams_CARD.jpg"
+                     class="card-img-top"
+                     alt="Tennis">
+
+                <div class="card-body">
+
+                    <h3>Tennis</h3>
+
+                    <p>
+                        Improve your technique through individual and group lessons.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4 mb-4">
+
+            <div class="card h-100">
+
+                <img src="images/phelps card.jpg"
+                     class="card-img-top"
+                     alt="Swimming">
+
+                <div class="card-body">
+
+                    <h3>Swimming</h3>
+
+                    <p>
+                        Enjoy modern pools and professional swimming programs.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Membership Button -->
+
+<div class="text-center mb-5">
+
+    <button
+        type="button"
+        class="btn btn-success"
+        data-bs-toggle="modal"
+        data-bs-target="#membershipModal">
+
+        View Membership Plans
+
+    </button>
+
+</div>
+<!-- Modal -->
+
+<div class="modal fade"
+     id="membershipModal"
+     tabindex="-1">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2 class="modal-title">
+                    Membership Plans
+                </h2>
+
+                <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <h3>Basic Plan</h3>
+
+                <p>
+                    Access to one sports activity and club facilities.
+                </p>
+
+                <hr>
+
+                <h3>Premium Plan</h3>
+
+                <p>
+                    Unlimited access to football, tennis and swimming programs.
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+
+                    Close
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Footer -->
+
+<footer class="bg-success text-white text-center p-4">
+
+    <h3>Elite Sports Club</h3>
+
+    <p>Email: info@elitesportsclub.com</p>
+
+    <p>Phone: +54 11 1234 5678</p>
+
+    <p>
+        <a href="https://www.instagram.com"
+           target="_blank"
+           class="text-white">
+            Instagram
+        </a>
+    </p>
+
+    <p>
+        © 2026 Elite Sports Club
+    </p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
